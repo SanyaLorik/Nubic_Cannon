@@ -6,13 +6,13 @@ using Zenject;
 public class RecordNC : MonoBehaviour
 {
     [Inject] private WindowSwitcher _windowSwitcher;
-    [Inject] private IGameSave<GameSaveNC> _gameData;
+    [Inject] private IGameSave _gameData;
 
-    private GameSaveNC _gameSave;
+    private GameSave _gameSave;
 
     private void Start()
     {
-        SetRecordText(_gameData.GetSave.Record.Distance);
+        SetRecordText(_gameData.GetSave<GameSave>().Record.Distance);
     }
 
     public void SetNewRecord(int distance)

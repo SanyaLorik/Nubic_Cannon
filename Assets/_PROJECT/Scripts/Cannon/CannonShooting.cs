@@ -6,7 +6,7 @@ public class CannonShooting : MonoBehaviour
     [SerializeField] private CannonOrientation _cannonOrientation;
     [SerializeField] private PowerSpeedometer _powerSpeedometer;
 
-    [Inject] private GameDataNC _gameDataNC;
+    [Inject] private GameData _gameDataNC;
 
     public void Shoot(Nubic nubic)
     {

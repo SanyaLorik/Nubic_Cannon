@@ -18,7 +18,7 @@ public class NubicMovement : MonoBehaviour
     [SerializeField] private Vector3 _minReboundVelocity;
 
     [Inject] private IInputDirection3 _inputDirection;
-    [Inject] private GameDataNC _gameData;
+    [Inject] private GameData _gameData;
 
     public event Action OnDead;
 

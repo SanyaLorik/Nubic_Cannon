@@ -23,7 +23,7 @@ public class GameOver : MonoBehaviour
     [SerializeField] private Button _continueButton;
 
     [Inject] private WindowSwitcher _windowSwitcher;
-    [Inject] private GameDataNC _gameDataNC;
+    [Inject] private GameData _gameDataNC;
 
     private void OnEnable()
     {

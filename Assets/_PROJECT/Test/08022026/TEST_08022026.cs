@@ -6,11 +6,13 @@ public class TEST_08022026 : MonoBehaviour
 {
     public int number; 
 
+    /*
     [Inject]
-    private void Construct(IGameSave<GameSaveNC> _gameSave, LocalizationDataNC localizationDataNC)
+    private void Construct(IGameSave<GameSave> _gameSave, LocalizationData localizationDataNC)
     {
         //_gameSave.GetSave.Economic.Money = number;
         //_gameSave.Save();
         print(localizationDataNC);
     }
+    */
 }

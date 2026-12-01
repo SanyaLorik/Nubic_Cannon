@@ -12,7 +12,7 @@ public class PowerSpeedometer: MonoBehaviour
     [SerializeField] private Transform _to;
     [SerializeField] private ParametrBase<Transform> _arrow;
 
-    [Inject] private GameDataNC _gameDataNC;
+    [Inject] private GameData _gameDataNC;
 
     private CancellationTokenSource _tokenSource;
     private Tween _tween;

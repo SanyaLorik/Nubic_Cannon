@@ -9,9 +9,9 @@ EditorBuildSettings:
     path: Assets/_MODULES/Architecture_M/Boostrap/Scene/Boostrap.unity
     guid: 6d8246cd9b81e7a4c91597fdfde0d4ed
   - enabled: 1
-    path: Assets/_PROJECT/Shop/Main.unity
-    guid: dd1c6118c588bf14e89102df8bf9fbfb
+    path: Assets/_PROJECT/Scenes/Main.unity
+    guid: 99c9720ab356a0642a771bea13969a05
   m_configObjects:
     com.unity.addressableassets: {fileID: 11400000, guid: 5c8c12e077e772c478515b79b1db644a, type: 2}
-    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 17e2e198d7236fc4598ff9488fcfd81e, type: 3}
   m_UseUCBPForAssetBundles: 0
